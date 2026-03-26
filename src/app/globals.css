@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --font-inter: 'Inter', system-ui, sans-serif;
+  --font-outfit: 'Outfit', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-earth-50 text-warrior-dark antialiased;
+    font-family: var(--font-inter);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-outfit);
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-full bg-sky-500 text-white font-semibold text-sm tracking-wide shadow-md hover:bg-sky-600 active:scale-95 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-full bg-earth-100 text-warrior-dark font-semibold text-sm tracking-wide border border-earth-300 hover:bg-earth-200 active:scale-95 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-earth-400 focus:ring-offset-2;
+  }
+
+  .btn-warrior {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-full bg-gradient-to-r from-sky-500 to-sky-600 text-white font-bold text-sm tracking-wide shadow-lg hover:shadow-xl hover:from-sky-600 hover:to-sky-700 active:scale-95 transition-all duration-200;
+  }
+
+  .card {
+    @apply bg-white rounded-2xl shadow-sm border border-earth-100 p-6;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold text-warrior-dark font-display;
+  }
+
+  .section-subtitle {
+    @apply text-lg text-warrior-dark/60 mt-3 max-w-2xl;
+  }
+
+  .badge-rider {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-earth-100 text-earth-600 border border-earth-200;
+  }
+
+  .badge-warrior {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-sky-100 text-sky-700 border border-sky-200;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
